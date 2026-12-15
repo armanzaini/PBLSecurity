@@ -1,0 +1,10 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.RTConnect" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="android:windowBackground">#0A2A37</item>
+        <item name="android:windowSplashScreenBackground">#0A2A37</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@android:color/transparent</item>
+    </style>
+
+    <style name="Theme.RTConnect" parent="Base.Theme.RTConnect" />
+</resources>

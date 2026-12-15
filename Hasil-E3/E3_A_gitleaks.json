@@ -1,0 +1,22 @@
+[
+ {
+  "RuleID": "generic-api-key",
+  "Description": "Detected a Generic API Key, potentially exposing access to various services and sensitive operations.",
+  "StartLine": 5,
+  "EndLine": 5,
+  "StartColumn": 16,
+  "EndColumn": 73,
+  "Match": "API_KEY = \"REDACTED\"",
+  "Secret": "REDACTED",
+  "File": "RTConnect-beforefix/app/src/main/java/com/example/rtconnect/data/network/ApiConfig.kt",
+  "SymlinkFile": "",
+  "Commit": "",
+  "Entropy": 4.778678,
+  "Author": "",
+  "Email": "",
+  "Date": "",
+  "Message": "",
+  "Tags": [],
+  "Fingerprint": "RTConnect-beforefix/app/src/main/java/com/example/rtconnect/data/network/ApiConfig.kt:generic-api-key:5"
+ }
+]
